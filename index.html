@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+    <style>
+        body { font-family: ; max-width: 400px; margin: 50px auto; padding: 20px; background-color: rgb(12, 150, 104); }
+        input, button { width: 100%; padding: 10px; margin: 10px 0; }
+        button { background-color: rgb(159, 0, 0); color: rgb(0, 0, 0); border: none;  cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Add User</h2>
+    <form action="submit.php" method="POST">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <button type="submit">Submit</button>
+    </form>
+    <a href="display.php">View All Users</a>
+</body>
+</html>
